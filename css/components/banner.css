@@ -1,0 +1,19 @@
+.games{
+   background-image: url(../../images/grey3.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+
+.riot{
+   background-image: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.1) 60%), url(../../images/riot.webp);
+  background-size: cover;
+  background-position: center;
+
+}
+
+.esport{
+   background-image: url(../../images/grey3.jpg);
+  background-size: cover;
+  background-position: center;
+}

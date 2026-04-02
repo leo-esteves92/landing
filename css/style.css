@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&display=swap" rel="stylesheet");
+
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/card.css");
+
+
+body{
+  background-color: black;
+  color: black;
+}
+
+
+.title{
+  font-family:Bebas Neue, sans-serif;
+  color: rgb(245,245,245);
+  text-decoration: underline;
+}
+
+h2{
+  text-align: center;
+  color: rgb(225,225,225);
+}
+
+.text{
+  font-family: 'Inter', sans-serif;
+  font-size: 30px;
+  color: rgb(255, 255, 255 / 1.0);
+}
+
+h1{
+  font-family: Bebas Neue, sans-serif;
+}

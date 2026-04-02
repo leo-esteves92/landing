@@ -1,0 +1,44 @@
+#playbutton{
+  background-color: #ff0000;
+   outline: 2px solid black;
+   padding: 15px 20px;
+   text-align: center;
+   text-decoration-line: none;
+   color: rgb(0, 0, 0);
+   font-size: 18px;
+   font-family:Bebas;
+   margin: 0px auto;
+   display: block;
+   width: 95px;
+   font-weight: bold;
+}
+
+#playbutton:hover{
+  background-color: #fc7262;
+   outline: 2px solid black;
+   padding: 15px 20px;
+   text-align: center;
+   text-decoration-line: none;
+   color: rgb(0, 0, 0);
+   font-size: 18px;
+   font-family:Bebas;
+   margin: 0px auto;
+   display: block;
+   width: 95px;
+   font-weight: bold;
+}
+
+.link{
+  background-color: #ff0000;
+   outline: 3px solid black;
+   padding: 15px 20px;
+   text-align: center;
+   text-decoration-line: none;
+   color: rgb(0, 0, 0);
+   font-size: 18px;
+   font-family:Bebas;
+   margin: 0px auto;
+   display: block;
+   width: 105px;
+   font-weight: bold;
+}

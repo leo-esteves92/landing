@@ -1,0 +1,32 @@
+.gameplay{
+  width: 350px;
+  height: 180px;
+  overflow: 2px;
+  border-radius: 5px;
+  padding: 10px, auto;
+}
+
+#horizontal-list{
+  list-style: none;
+  padding: 5px, auto;
+}
+
+#horizontal-list li{
+  display: inline;
+  padding: 10px, auto;
+
+}
+
+#val:hover{
+  filter: brightness(1.3);
+
+}
+
+#lol:hover{
+  filter: brightness(1.3);
+
+}
+#tot:hover{
+  filter: brightness(1.3);
+
+}
